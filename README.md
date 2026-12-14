@@ -6,9 +6,10 @@ A responsive, personal Spanish learning app built from the Spanish Listening Glo
 
 ## Learn your way
 
-- 160 glossary entries, with the original meanings, forms heard, regional notes, and references to seven source videos.
+- 189 glossary entries, with the original meanings, forms heard, regional notes, and references to 10 source videos.
 - 18 everyday words with original, bundled SVG illustrations.
 - Single-answer and multi-answer quizzes, picture vocabulary, listening, written recall, and flashcards.
+- The full glossary quiz asks one question per glossary entry.
 - Four grammar mini lessons: ser/estar, past tenses, reflexive verbs, and por/para.
 - Spaced review at 1, 3, 7, 14, 30, and 60 days; a missed word returns in 10 minutes.
 - Daily goals, XP, streaks, saved words, search, deck filters, and progress backups.
@@ -16,7 +17,7 @@ A responsive, personal Spanish learning app built from the Spanish Listening Glo
 
 ## Data & privacy
 
-The glossary is a **23 November 2026 snapshot**, not a live connection to Google Docs. Future glossary changes need to be incorporated into data.js and deployed. Your Google Doc is not changed by this app.
+The glossary is a **14 December 2026 snapshot**, not a live connection to Google Docs. Future glossary changes need to be incorporated into data.js and deployed. Your Google Doc is not changed by this app.
 
 The public repository and app include the bundled learning vocabulary. Personal study progress is stored only in this browser under dale-progress-v1. There are no accounts, analytics, API keys, or server-side user records. Progress does not sync automatically between devices: export a JSON backup from Progress and import it on another device. Clearing browser data removes local progress.
 

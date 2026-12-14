@@ -1,5 +1,5 @@
 window.DALE_DATA = {
-  "updated": "2026-11-23",
+  "updated": "2026-12-14",
   "terms": [
     {
       "id": "g-1",
@@ -130,7 +130,8 @@ window.DALE_DATA = {
       "category": "Verbs",
       "origin": "glossary",
       "sources": [
-        "S1"
+        "S1",
+        "S10"
       ]
     },
     {
@@ -288,6 +289,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-161",
+      "es": "darse cuenta de",
+      "en": "to realize; noticing the gap between social media and everyday life",
+      "example": "te das cuenta",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S10"
+      ]
+    },
+    {
       "id": "g-27",
       "es": "decir",
       "en": "to say, tell; «siempre te dicen» = people always tell you",
@@ -329,6 +341,17 @@ window.DALE_DATA = {
       "origin": "glossary",
       "sources": [
         "S4"
+      ]
+    },
+    {
+      "id": "g-162",
+      "es": "dejar secuelas",
+      "en": "to leave lasting effects; describing an emotionally difficult experience",
+      "example": "me puede dejar secuelas",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S10"
       ]
     },
     {
@@ -486,6 +509,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-163",
+      "es": "fijarse en",
+      "en": "to notice, pay attention to; height was the first thing she noticed",
+      "example": "me fijo",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S8"
+      ]
+    },
+    {
       "id": "g-45",
       "es": "hacer amigos",
       "en": "to make friends",
@@ -608,6 +642,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-164",
+      "es": "medir",
+      "en": "to measure; the wax palms reach great heights",
+      "example": "miden",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S9"
+      ]
+    },
+    {
       "id": "g-56",
       "es": "mentir / engañar",
       "en": "to lie, deceive",
@@ -652,6 +697,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-165",
+      "es": "pasarse de un extremo a otro",
+      "en": "to go from one extreme to the other; about changing attitudes toward therapy",
+      "example": "nos pasamos para el otro lado",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S10"
+      ]
+    },
+    {
       "id": "g-60",
       "es": "perder",
       "en": "to be lost; «se perdió un poco la idea»",
@@ -685,6 +741,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-166",
+      "es": "poner un límite",
+      "en": "to set a boundary; presented as a sign of confidence",
+      "example": "poner un límite",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S8"
+      ]
+    },
+    {
       "id": "g-63",
       "es": "ponerse de moda",
       "en": "to become fashionable or popular",
@@ -692,7 +759,8 @@ window.DALE_DATA = {
       "category": "Verbs",
       "origin": "glossary",
       "sources": [
-        "S1"
+        "S1",
+        "S10"
       ]
     },
     {
@@ -729,6 +797,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-167",
+      "es": "producirse",
+      "en": "to be produced; coffee, emeralds, and tropical fruits in Colombia",
+      "example": "se produce",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S9"
+      ]
+    },
+    {
       "id": "g-67",
       "es": "proyectar",
       "en": "to project; «proyectas en la persona lo que quieres ver»",
@@ -742,12 +821,13 @@ window.DALE_DATA = {
     {
       "id": "g-68",
       "es": "quedar",
-      "en": "to meet up; «quedar para tomar un café»",
-      "example": "quedar con alguien",
+      "en": "to meet up; to suit or look good (clothing)",
+      "example": "quedar con alguien; le queda bien",
       "category": "Verbs",
       "origin": "glossary",
       "sources": [
-        "S2"
+        "S2",
+        "S8"
       ]
     },
     {
@@ -839,6 +919,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-168",
+      "es": "reprimir",
+      "en": "to suppress; mental-health topics were hidden for years",
+      "example": "se reprimieron",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S10"
+      ]
+    },
+    {
       "id": "g-77",
       "es": "salir con alguien",
       "en": "to date someone",
@@ -905,6 +996,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-169",
+      "es": "sonar",
+      "en": "to sound, be played; Colombia’s anthem airs twice daily",
+      "example": "suena",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S9"
+      ]
+    },
+    {
       "id": "g-83",
       "es": "subir",
       "en": "to post, upload; «subir fotos a las redes»",
@@ -913,6 +1015,28 @@ window.DALE_DATA = {
       "origin": "glossary",
       "sources": [
         "S1"
+      ]
+    },
+    {
+      "id": "g-170",
+      "es": "sumar",
+      "en": "to add to; something that counts as a plus in attraction",
+      "example": "suma / le suma",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S8"
+      ]
+    },
+    {
+      "id": "g-171",
+      "es": "traer",
+      "en": "to bring; Pablo Escobar brought hippos to Colombia",
+      "example": "trajo",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S9"
       ]
     },
     {
@@ -929,12 +1053,13 @@ window.DALE_DATA = {
     {
       "id": "g-85",
       "es": "tratar",
-      "en": "to treat; used for habits treated as normal",
-      "example": "tratamos como si fueran normales",
+      "en": "to treat or regard as; «tratar mal a los camareros» = to treat servers badly",
+      "example": "tratar / tratamos como si fueran normales / tratar mal a alguien",
       "category": "Verbs",
       "origin": "glossary",
       "sources": [
-        "S1"
+        "S1",
+        "S8"
       ]
     },
     {
@@ -971,6 +1096,28 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-172",
+      "es": "visibilizar",
+      "en": "to make visible, bring into public awareness; mental-health issues",
+      "example": "se empezó a visibilizar",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S10"
+      ]
+    },
+    {
+      "id": "g-173",
+      "es": "vivir",
+      "en": "to live in the wild",
+      "example": "viven en libertad",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S9"
+      ]
+    },
+    {
       "id": "g-89",
       "es": "a la mano",
       "en": "readily available, close at hand",
@@ -990,6 +1137,28 @@ window.DALE_DATA = {
       "origin": "glossary",
       "sources": [
         "S1"
+      ]
+    },
+    {
+      "id": "g-174",
+      "es": "bajo tierra",
+      "en": "underground; describing the salt cathedral in Zipaquirá",
+      "example": "",
+      "category": "Expressions",
+      "origin": "glossary",
+      "sources": [
+        "S9"
+      ]
+    },
+    {
+      "id": "g-175",
+      "es": "caer en el algoritmo",
+      "en": "to get drawn into a recommendation algorithm; repeated content can feel more common than it is",
+      "example": "caer en el algoritmo",
+      "category": "Expressions",
+      "origin": "glossary",
+      "sources": [
+        "S10"
       ]
     },
     {
@@ -1034,6 +1203,17 @@ window.DALE_DATA = {
       "origin": "glossary",
       "sources": [
         "S7"
+      ]
+    },
+    {
+      "id": "g-176",
+      "es": "de unos años para acá",
+      "en": "over the past few years; Argentina/Colombia podcast phrasing",
+      "example": "",
+      "category": "Expressions",
+      "origin": "glossary",
+      "sources": [
+        "S10"
       ]
     },
     {
@@ -1105,6 +1285,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-177",
+      "es": "estar mal visto",
+      "en": "to be frowned upon; talking about depression or seeing a psychologist",
+      "example": "está mal visto",
+      "category": "Expressions",
+      "origin": "glossary",
+      "sources": [
+        "S10"
+      ]
+    },
+    {
       "id": "g-101",
       "es": "fuera de lugar",
       "en": "inappropriate, out of place",
@@ -1138,6 +1329,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-178",
+      "es": "me hace ruido",
+      "en": "it feels off, gives me pause; used when questioning long-term therapy",
+      "example": "",
+      "category": "Expressions",
+      "origin": "glossary",
+      "sources": [
+        "S10"
+      ]
+    },
+    {
       "id": "g-104",
       "es": "me hizo clic",
       "en": "it clicked for me; a realization",
@@ -1146,6 +1348,17 @@ window.DALE_DATA = {
       "origin": "glossary",
       "sources": [
         "S3"
+      ]
+    },
+    {
+      "id": "g-179",
+      "es": "me la baja",
+      "en": "it turns me off; colloquial Argentine expression about a behavior on a date",
+      "example": "",
+      "category": "Expressions",
+      "origin": "glossary",
+      "sources": [
+        "S8"
       ]
     },
     {
@@ -1314,6 +1527,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-180",
+      "es": "arisca/o",
+      "en": "standoffish, not very affectionate; the speaker compares herself to a cat",
+      "example": "",
+      "category": "Words",
+      "origin": "glossary",
+      "sources": [
+        "S8"
+      ]
+    },
+    {
       "id": "g-120",
       "es": "chiquito/a",
       "en": "little, small; colloquial for a young child",
@@ -1322,6 +1546,17 @@ window.DALE_DATA = {
       "origin": "glossary",
       "sources": [
         "S1"
+      ]
+    },
+    {
+      "id": "g-181",
+      "es": "confianzudo/a",
+      "en": "overfamiliar, too touchy; a person who grabs someone without permission",
+      "example": "",
+      "category": "Words",
+      "origin": "glossary",
+      "sources": [
+        "S8"
       ]
     },
     {
@@ -1355,6 +1590,17 @@ window.DALE_DATA = {
       "origin": "glossary",
       "sources": [
         "S3"
+      ]
+    },
+    {
+      "id": "g-182",
+      "es": "el himno nacional",
+      "en": "the national anthem; played twice daily on Colombian radio and television",
+      "example": "",
+      "category": "Words",
+      "origin": "glossary",
+      "sources": [
+        "S9"
       ]
     },
     {
@@ -1413,6 +1659,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-183",
+      "es": "fanfarrón/a",
+      "en": "boastful, a braggart; contrasted with quiet self-confidence",
+      "example": "",
+      "category": "Words",
+      "origin": "glossary",
+      "sources": [
+        "S8"
+      ]
+    },
+    {
       "id": "g-129",
       "es": "fuegos artificiales",
       "en": "fireworks",
@@ -1443,6 +1700,28 @@ window.DALE_DATA = {
       "origin": "glossary",
       "sources": [
         "S2"
+      ]
+    },
+    {
+      "id": "g-184",
+      "es": "la bajada de línea",
+      "en": "an imposed message or set line; here, gender expectations taught to boys",
+      "example": "",
+      "category": "Words",
+      "origin": "glossary",
+      "sources": [
+        "S10"
+      ]
+    },
+    {
+      "id": "g-185",
+      "es": "la cirugía estética",
+      "en": "cosmetic surgery; Colombia is described as a destination for it",
+      "example": "",
+      "category": "Words",
+      "origin": "glossary",
+      "sources": [
+        "S9"
       ]
     },
     {
@@ -1508,7 +1787,19 @@ window.DALE_DATA = {
       "category": "Words",
       "origin": "glossary",
       "sources": [
-        "S6"
+        "S6",
+        "S9"
+      ]
+    },
+    {
+      "id": "g-186",
+      "es": "la lengua de señas",
+      "en": "sign language; Colombian Sign Language is mentioned among languages spoken in Colombia",
+      "example": "",
+      "category": "Words",
+      "origin": "glossary",
+      "sources": [
+        "S9"
       ]
     },
     {
@@ -1520,6 +1811,17 @@ window.DALE_DATA = {
       "origin": "glossary",
       "sources": [
         "S6"
+      ]
+    },
+    {
+      "id": "g-187",
+      "es": "la palmera",
+      "en": "palm tree; the palms of Valle de Cocora are described as exceptionally tall",
+      "example": "",
+      "category": "Words",
+      "origin": "glossary",
+      "sources": [
+        "S9"
       ]
     },
     {
@@ -1567,6 +1869,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-188",
+      "es": "la rana dorada venenosa",
+      "en": "golden poison frog; Colombia’s highly poisonous frog",
+      "example": "",
+      "category": "Words",
+      "origin": "glossary",
+      "sources": [
+        "S9"
+      ]
+    },
+    {
       "id": "g-143",
       "es": "la referencia",
       "en": "a reference; someone who can vouch for a person",
@@ -1597,6 +1910,17 @@ window.DALE_DATA = {
       "origin": "glossary",
       "sources": [
         "S3"
+      ]
+    },
+    {
+      "id": "g-189",
+      "es": "la terapia de pareja",
+      "en": "couples therapy; mentioned as becoming more familiar in Colombia",
+      "example": "",
+      "category": "Words",
+      "origin": "glossary",
+      "sources": [
+        "S10"
       ]
     },
     {
@@ -2011,6 +2335,27 @@ window.DALE_DATA = {
       "date": "16 November 2026",
       "title": "French Girl Became FLUENT in SPANISH... in Ireland?!",
       "url": "https://youtu.be/90CQ-rH6JHA",
+      "method": "YouTube auto-generated Spanish captions."
+    },
+    {
+      "id": "S8",
+      "date": "3 December 2026",
+      "title": "What Makes Men Attractive? (Spanish Podcast)",
+      "url": "https://youtu.be/3aOvkdj0Fgw",
+      "method": "YouTube auto-generated Spanish captions."
+    },
+    {
+      "id": "S9",
+      "date": "3 December 2026",
+      "title": "8 SHOCKING FACTS ABOUT COLOMBIA - Beginner Spanish",
+      "url": "https://youtu.be/3-Jktl4Wjaw",
+      "method": "YouTube auto-generated Spanish captions."
+    },
+    {
+      "id": "S10",
+      "date": "3 December 2026",
+      "title": "Are We Becoming Obsessed With Therapy? | Spanish Podcast",
+      "url": "https://youtu.be/lRFgq6Y0KyM",
       "method": "YouTube auto-generated Spanish captions."
     }
   ],
