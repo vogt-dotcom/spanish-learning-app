@@ -1,5 +1,5 @@
 window.DALE_DATA = {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "terms": [
     {
       "id": "g-1",
@@ -57,6 +57,28 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-190",
+      "es": "agobiar",
+      "en": "to overwhelm or stress someone out, as crowded streets do",
+      "example": "me agobia",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S11"
+      ]
+    },
+    {
+      "id": "g-191",
+      "es": "aparentar",
+      "en": "to give the impression of having something, such as more money",
+      "example": "aparentar tener más dinero",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S12"
+      ]
+    },
+    {
       "id": "g-6",
       "es": "apartar una casa",
       "en": "to reserve a home or start paying toward one",
@@ -82,11 +104,12 @@ window.DALE_DATA = {
       "id": "g-8",
       "es": "aprovecharse de",
       "en": "to take advantage of, exploit",
-      "example": "se aprovechan de sus hijos",
+      "example": "se aprovechan de sus hijos / aprovecharse de vos",
       "category": "Verbs",
       "origin": "glossary",
       "sources": [
-        "S1"
+        "S1",
+        "S12"
       ]
     },
     {
@@ -135,6 +158,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-192",
+      "es": "bancarse",
+      "en": "to put up with something or someone (colloquial, Argentina)",
+      "example": "bancarte",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S11"
+      ]
+    },
+    {
       "id": "g-13",
       "es": "casarse",
       "en": "to get married",
@@ -165,6 +199,18 @@ window.DALE_DATA = {
       "origin": "glossary",
       "sources": [
         "S6"
+      ]
+    },
+    {
+      "id": "g-193",
+      "es": "colarse",
+      "en": "to sneak in or enter without permission",
+      "example": "colarse en el metro / te colaste",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S11",
+        "S12"
       ]
     },
     {
@@ -490,11 +536,12 @@ window.DALE_DATA = {
       "id": "g-43",
       "es": "endeudarse",
       "en": "to go into debt",
-      "example": "endeudarse varios años",
+      "example": "endeudarse varios años / se estaba endeudando",
       "category": "Verbs",
       "origin": "glossary",
       "sources": [
-        "S1"
+        "S1",
+        "S12"
       ]
     },
     {
@@ -517,6 +564,39 @@ window.DALE_DATA = {
       "origin": "glossary",
       "sources": [
         "S8"
+      ]
+    },
+    {
+      "id": "g-194",
+      "es": "fingir",
+      "en": "to pretend or fake something. «Fingilo» is an Argentine informal command",
+      "example": "fingió / fingilo",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S12"
+      ]
+    },
+    {
+      "id": "g-195",
+      "es": "fomentar",
+      "en": "to encourage or promote, as with tourism in less visited areas",
+      "example": "que fomenten el turismo",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S11"
+      ]
+    },
+    {
+      "id": "g-196",
+      "es": "funar",
+      "en": "to call someone out publicly, often online (colloquial, Latin America)",
+      "example": "la funaron",
+      "category": "Verbs",
+      "origin": "glossary",
+      "sources": [
+        "S12"
       ]
     },
     {
@@ -811,11 +891,12 @@ window.DALE_DATA = {
       "id": "g-67",
       "es": "proyectar",
       "en": "to project; «proyectas en la persona lo que quieres ver»",
-      "example": "proyectas",
+      "example": "proyectas / proyectás",
       "category": "Verbs",
       "origin": "glossary",
       "sources": [
-        "S2"
+        "S2",
+        "S12"
       ]
     },
     {
@@ -1118,6 +1199,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-197",
+      "es": "a corto plazo",
+      "en": "in the short term",
+      "example": "",
+      "category": "Expressions",
+      "origin": "glossary",
+      "sources": [
+        "S11"
+      ]
+    },
+    {
       "id": "g-89",
       "es": "a la mano",
       "en": "readily available, close at hand",
@@ -1229,6 +1321,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-198",
+      "es": "en cuanto a",
+      "en": "as for, with regard to",
+      "example": "",
+      "category": "Expressions",
+      "origin": "glossary",
+      "sources": [
+        "S11"
+      ]
+    },
+    {
       "id": "g-96",
       "es": "estar a full",
       "en": "to be going all out, constantly active; colloquial Argentina",
@@ -1304,6 +1407,17 @@ window.DALE_DATA = {
       "origin": "glossary",
       "sources": [
         "S1"
+      ]
+    },
+    {
+      "id": "g-199",
+      "es": "hacerse realidad",
+      "en": "to become a reality or come true",
+      "example": "se hace realidad",
+      "category": "Expressions",
+      "origin": "glossary",
+      "sources": [
+        "S12"
       ]
     },
     {
@@ -1406,6 +1520,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-200",
+      "es": "por ende",
+      "en": "therefore, as a result",
+      "example": "",
+      "category": "Expressions",
+      "origin": "glossary",
+      "sources": [
+        "S12"
+      ]
+    },
+    {
       "id": "g-109",
       "es": "por excelencia",
       "en": "quintessential; the classic or best-known example",
@@ -1458,6 +1583,17 @@ window.DALE_DATA = {
       "origin": "glossary",
       "sources": [
         "S1"
+      ]
+    },
+    {
+      "id": "g-201",
+      "es": "ser un fantasma",
+      "en": "to be a show-off or a poser (colloquial, Argentina)",
+      "example": "",
+      "category": "Expressions",
+      "origin": "glossary",
+      "sources": [
+        "S12"
       ]
     },
     {
@@ -1527,6 +1663,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-202",
+      "es": "abarrotado/a",
+      "en": "packed or crammed, as with streets full of people",
+      "example": "",
+      "category": "Words",
+      "origin": "glossary",
+      "sources": [
+        "S11"
+      ]
+    },
+    {
       "id": "g-180",
       "es": "arisca/o",
       "en": "standoffish, not very affectionate; the speaker compares herself to a cat",
@@ -1560,6 +1707,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-203",
+      "es": "el alquiler temporario",
+      "en": "short-term rental. «Temporario» is common in Argentina",
+      "example": "",
+      "category": "Words",
+      "origin": "glossary",
+      "sources": [
+        "S11"
+      ]
+    },
+    {
       "id": "g-121",
       "es": "el boliche",
       "en": "nightclub, club; Argentina; Spain usually says «discoteca»",
@@ -1579,6 +1737,28 @@ window.DALE_DATA = {
       "origin": "glossary",
       "sources": [
         "S1"
+      ]
+    },
+    {
+      "id": "g-204",
+      "es": "el cupo",
+      "en": "a quota or a limit on available places",
+      "example": "",
+      "category": "Words",
+      "origin": "glossary",
+      "sources": [
+        "S11"
+      ]
+    },
+    {
+      "id": "g-205",
+      "es": "el fajo de billetes",
+      "en": "a wad of banknotes",
+      "example": "",
+      "category": "Words",
+      "origin": "glossary",
+      "sources": [
+        "S12"
       ]
     },
     {
@@ -1611,7 +1791,8 @@ window.DALE_DATA = {
       "category": "Words",
       "origin": "glossary",
       "sources": [
-        "S4"
+        "S4",
+        "S11"
       ]
     },
     {
@@ -1645,6 +1826,17 @@ window.DALE_DATA = {
       "origin": "glossary",
       "sources": [
         "S1"
+      ]
+    },
+    {
+      "id": "g-206",
+      "es": "el síndrome del impostor",
+      "en": "impostor syndrome",
+      "example": "",
+      "category": "Words",
+      "origin": "glossary",
+      "sources": [
+        "S12"
       ]
     },
     {
@@ -1913,6 +2105,17 @@ window.DALE_DATA = {
       ]
     },
     {
+      "id": "g-207",
+      "es": "la temporada alta",
+      "en": "peak season, the busiest period for travel",
+      "example": "",
+      "category": "Words",
+      "origin": "glossary",
+      "sources": [
+        "S11"
+      ]
+    },
+    {
       "id": "g-189",
       "es": "la terapia de pareja",
       "en": "couples therapy; mentioned as becoming more familiar in Colombia",
@@ -1921,6 +2124,17 @@ window.DALE_DATA = {
       "origin": "glossary",
       "sources": [
         "S10"
+      ]
+    },
+    {
+      "id": "g-208",
+      "es": "la vidriera",
+      "en": "shop window (common in Argentina)",
+      "example": "",
+      "category": "Words",
+      "origin": "glossary",
+      "sources": [
+        "S11"
       ]
     },
     {
@@ -2356,6 +2570,20 @@ window.DALE_DATA = {
       "date": "3 December 2026",
       "title": "Are We Becoming Obsessed With Therapy? | Spanish Podcast",
       "url": "https://youtu.be/lRFgq6Y0KyM",
+      "method": "YouTube auto-generated Spanish captions."
+    },
+    {
+      "id": "S11",
+      "date": "15 December 2026",
+      "title": "Spanish Podcast: Should Tourists Really Go Home?",
+      "url": "https://youtu.be/M-N0T0xNEKM",
+      "method": "YouTube auto-generated Spanish captions."
+    },
+    {
+      "id": "S12",
+      "date": "15 December 2026",
+      "title": "Fake It Till You Make It: Real or Myth? (Easy Spanish Podcast)",
+      "url": "https://youtu.be/ZCM2jgBtAEw",
       "method": "YouTube auto-generated Spanish captions."
     }
   ],

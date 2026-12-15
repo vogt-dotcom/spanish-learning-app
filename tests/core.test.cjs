@@ -4,10 +4,10 @@ const ctx={};vm.createContext(ctx);
 vm.runInContext(fs.readFileSync('core.js','utf8'),ctx);
 vm.runInContext(fs.readFileSync('data.js','utf8').replace('window.DALE_DATA','globalThis.DATA'),ctx);
 const C=ctx.DaleCore,D=ctx.DATA;
-assert.equal(D.terms.length,207);
-assert.equal(new Set(D.terms.map(t=>t.id)).size,207);
-assert.equal(D.terms.filter(t=>t.origin==='glossary').length,189);
-assert.equal(D.sources.length,10);
+assert.equal(D.terms.length,226);
+assert.equal(new Set(D.terms.map(t=>t.id)).size,226);
+assert.equal(D.terms.filter(t=>t.origin==='glossary').length,208);
+assert.equal(D.sources.length,12);
 for(const t of D.terms){assert.ok(t.es&&t.en);for(const s of t.sources)assert.ok(D.sources.some(x=>x.id===s));if(t.image)assert.ok(fs.existsSync('assets/'+t.image+'.svg'));}
 assert.ok(C.grade([0,2],[2,0]));assert.ok(!C.grade([0],[0,2]));assert.ok(!C.grade([0,1,2],[0,2]));
 assert.equal(C.normalize('  ¿Dónde   está? '),'dónde está');
