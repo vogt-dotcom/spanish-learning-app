@@ -1,4 +1,4 @@
-# ¡Dale! — Spanish practice
+# Pinche Spanish
 
 A responsive, personal Spanish learning app built from the Spanish Listening Glossary.
 
